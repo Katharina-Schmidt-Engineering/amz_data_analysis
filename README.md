@@ -23,3 +23,12 @@ The goal is to analyze sales patterns, identify top-performing products, and vis
 - Matplotlib / Seaborn (optional for additional plots)  
 
 ## Visualizations
+
+### Time Series of Sales
+![Aggregates Sales per Day](Sales_per_day.png)
+
+### Top States per Orders
+![Top States per Orders](5_orders_per_state.png)
+
+### Market Share in Top 5 States per Sales
+![Top Products in Top States](top5_products_top5_states.png)
